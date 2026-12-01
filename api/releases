@@ -6,11 +6,11 @@
       "version": "1.4.6",
       "build": "11",
       "notes": "Общая версия Android+iOS: в настройках «Поделиться приложением» (Android — APK, iPhone — IPA в Telegram), центр обновлений видит обе платформы",
-      "filename": "SmartCalculator-1.4.6.apk",
+      "filename": "SmartCalculator.apk",
       "size": 58845350,
       "sha256": "d046809061904b1046c563f784da28cfec671f4a9d0ba187634587f8eaed5857",
       "uploadedAt": 1796049336927,
-      "url": "https://github.com/popochkin213/smartcalc-releases/releases/download/v1.4.6/SmartCalculator-1.4.6.apk"
+      "url": "https://github.com/popochkin213/smartcalc-releases/releases/download/v1.4.6/SmartCalculator.apk"
     }
   ],
   "ios": [
@@ -20,11 +20,11 @@
       "version": "1.4.6",
       "build": "11",
       "notes": "Общая версия Android+iOS: «Поделиться приложением» (iPhone — IPA в Telegram), центр обновлений видит обе платформы. IPA без подписи: Sideloadly/AltStore с Apple ID (7 дней) или сертификат разработчика.",
-      "filename": "SmartCalculator-1.4.6-unsigned.ipa",
+      "filename": "SmartCalculator.ipa",
       "size": 31204407,
       "sha256": "fdb3b11dd8065705c50e7193afcde4fc552f8f61128c332b5a5800519487006c",
       "uploadedAt": 1796049593066,
-      "url": "https://github.com/popochkin213/smartcalc-releases/releases/download/v1.4.6/SmartCalculator-1.4.6-unsigned.ipa"
+      "url": "https://github.com/popochkin213/smartcalc-releases/releases/download/v1.4.6/SmartCalculator.ipa"
     }
   ]
 }
