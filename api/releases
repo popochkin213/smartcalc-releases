@@ -1,6 +1,18 @@
 {
   "android": [
     {
+      "id": "gh-v1.4.7-android",
+      "platform": "android",
+      "version": "1.4.7",
+      "build": "12",
+      "notes": "Большой багфикс: обновления через GitHub без ПК, выделение области в сканере, умный OCR, новые действия с примерами",
+      "filename": "SmartCalculator.apk",
+      "size": 59013906,
+      "sha256": "9a7dbd0f787dc007d9bd1d34d6586dcf917fd5f1fa26e37bc9de3d40ecf354a7",
+      "uploadedAt": 1796151220236,
+      "url": "https://github.com/popochkin213/smartcalc-releases/releases/download/v1.4.7/SmartCalculator.apk"
+    },
+    {
       "id": "0ebc3267-48e4-4d78-9101-a99e636bf167",
       "platform": "android",
       "version": "1.4.6",
@@ -14,6 +26,18 @@
     }
   ],
   "ios": [
+    {
+      "id": "gh-v1.4.7-ios",
+      "platform": "ios",
+      "version": "1.4.7",
+      "build": "12",
+      "notes": "Большой багфикс: обновления через GitHub без ПК, выделение области в сканере, умный OCR, новые действия с примерами",
+      "filename": "SmartCalculator.ipa",
+      "size": 31761373,
+      "sha256": "2ea14f14380fad67adceea36ff79de797848aac07d354b11d86cc126f1cb3bd4",
+      "uploadedAt": 1796151220236,
+      "url": "https://github.com/popochkin213/smartcalc-releases/releases/download/v1.4.7/SmartCalculator.ipa"
+    },
     {
       "id": "92ae70a4-884b-41ca-8b8b-7aea481697b0",
       "platform": "ios",
