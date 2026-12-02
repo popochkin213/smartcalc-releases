@@ -1,6 +1,18 @@
 {
   "android": [
     {
+      "id": "gh-v1.4.8-android",
+      "platform": "android",
+      "version": "1.4.8",
+      "build": "13",
+      "notes": "Новые функции, галерея в сканере, новые уравнения и достижения. Без «Факта дня», анекдота, «Задачи дня» и кнопки «Повезёт».",
+      "filename": "SmartCalculator.apk",
+      "size": 59139260,
+      "sha256": "40a99c11a5024dd4313e595c1d896358322eb4dcd9c93b15cef623b1a4195a39",
+      "uploadedAt": 1796229745649,
+      "url": "https://github.com/popochkin213/smartcalc-releases/releases/download/v1.4.8/SmartCalculator.apk"
+    },
+    {
       "id": "gh-v1.4.7-android",
       "platform": "android",
       "version": "1.4.7",
@@ -26,6 +38,18 @@
     }
   ],
   "ios": [
+    {
+      "id": "gh-v1.4.8-ios",
+      "platform": "ios",
+      "version": "1.4.8",
+      "build": "13",
+      "notes": "Новые функции, галерея в сканере, новые уравнения и достижения. Без «Факта дня», анекдота, «Задачи дня» и кнопки «Повезёт».",
+      "filename": "SmartCalculator.ipa",
+      "size": 31853958,
+      "sha256": "d58f1eaf21795d875a265a6d3a4236d47db79d3ff59877fa62adc08e12812431",
+      "uploadedAt": 1796229745649,
+      "url": "https://github.com/popochkin213/smartcalc-releases/releases/download/v1.4.8/SmartCalculator.ipa"
+    },
     {
       "id": "gh-v1.4.7-ios",
       "platform": "ios",
